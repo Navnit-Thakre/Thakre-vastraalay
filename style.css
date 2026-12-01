@@ -289,9 +289,11 @@ body {
     display: grid;
 
     grid-template-columns:
-        repeat(3, 1fr);
+        repeat(3, minmax(0, 1fr));
 
     gap: 22px;
+    align-items:start;
+    grid-auto-rows:max-content;
 }
 
 .product-card {
